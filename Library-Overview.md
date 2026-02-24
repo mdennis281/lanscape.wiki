@@ -44,8 +44,8 @@ for device in results.devices:
 | [`ScanType` / `ServiceScanStrategy`](Enums) | Enumerations for scan modes and service detection strategies |
 | [`PortManager`](PortManager) | CRUD operations for port lists |
 | [Models](Models) | Pydantic models for devices and scan results |
-| [`net_tools`](net_tools) | Network utility functions (subnet detection, ARP support check) |
-| [WebSocket Server](WebSocket-Server) | Real-time WebSocket API — protocol, actions, events, and delta updates |
+| [`net_tools`](net_tools) | Network utility functions (subnet detection, ARP support check, hostname resolution) |
+| [WebSocket Server](WebSocket-Server) | Real-time WebSocket API, HTTP discovery endpoint, mDNS, and CLI arguments |
 
 ## Architecture Overview
 
