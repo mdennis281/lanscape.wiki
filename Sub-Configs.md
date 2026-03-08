@@ -1,6 +1,6 @@
 # Sub-Configs
 
-Protocol-specific configuration models used by [`ScanConfig`](ScanConfig). All are Pydantic `BaseModel` subclasses with `from_dict()` and `to_dict()` methods.
+Protocol-specific configuration models used by [`ScanConfig`](ScanConfig). All inherit from `ConfigBase` (a Pydantic `BaseModel` subclass) which provides shared `from_dict()` and `to_dict()` methods.
 
 ---
 
