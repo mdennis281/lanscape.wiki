@@ -28,7 +28,9 @@ for device in scan.results.to_results().devices:
 | **[ScanManager](ScanManager)** | Create, track, and terminate scans |
 | **[SubnetScanner](SubnetScanner)** | The scan engine under the hood |
 | **[ScannerResults](ScannerResults)** | Export results as structured data or summaries |
+| **[Scan Pipeline](Scan-Pipeline)** | Composable stage pipeline — custom stages, progress tracking |
 | **[ScanConfig](ScanConfig)** | Configure subnets, ports, threads, and strategies |
+| **[PipelineConfig](PipelineConfig)** | Composable pipeline — explicit stage ordering and config |
 | **[Sub-Configs](Sub-Configs)** | Fine-tune Ping, ARP, Poke, Port, and Service scanning |
 | **[Enums](Enums)** | `ScanType`, `ServiceScanStrategy`, and other enumerations |
 | **[Models](Models)** | Pydantic models — `DeviceResult`, `ScanResults`, etc. |

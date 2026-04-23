@@ -6,9 +6,11 @@
 - [ScanManager](ScanManager)
 - [SubnetScanner](SubnetScanner)
 - [ScannerResults](ScannerResults)
+- [Scan Pipeline](Scan-Pipeline)
 
 **Configuration**
 - [ScanConfig](ScanConfig)
+- [PipelineConfig](PipelineConfig)
 - [Sub-Configs](Sub-Configs)
 - [Enums](Enums)
 
